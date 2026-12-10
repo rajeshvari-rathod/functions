@@ -533,7 +533,7 @@ Possible future improvements include:
 
 # 👨‍💻 Author
 
-**Data Analyzer and Transformer Program**
+Rajeshvari Rathod
 
 A Python project created to demonstrate fundamental Python programming concepts and basic data analysis techniques.
 

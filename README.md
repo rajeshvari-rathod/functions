@@ -535,10 +535,3 @@ Possible future improvements include:
 
 Rajeshvari Rathod
 
-A Python project created to demonstrate fundamental Python programming concepts and basic data analysis techniques.
-
----
-
-# 📜 License
-
-This project is created for educational and learning purposes.
